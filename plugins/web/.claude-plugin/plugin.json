@@ -1,0 +1,25 @@
+{
+  "name": "plainprobe-web",
+  "version": "1.0.0",
+  "description": "Web pages for AI agents: turn links, PDF and Office files into clean Markdown, or save a whole documentation site as a folder of Markdown files. Uses the Plainprobe Actors on Apify (Apify account needed, pay per page).",
+  "author": {
+    "name": "Plainprobe",
+    "url": "https://github.com/Plainprobe"
+  },
+  "homepage": "https://plainprobe.github.io",
+  "repository": "https://github.com/Plainprobe/plainprobe-skills",
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "web-scraping",
+    "pdf",
+    "documentation",
+    "mcp"
+  ],
+  "mcpServers": {
+    "url-to-markdown": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=plainprobe/url-to-markdown"
+    }
+  }
+}
