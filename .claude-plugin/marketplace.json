@@ -8,7 +8,12 @@
     {
       "name": "plainprobe-youtube",
       "source": "./",
-      "description": "YouTube transcripts for AI agents: read videos, playlists or channels, and find the exact second something is said. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript)."
+      "description": "YouTube transcripts for AI agents: read videos, playlists or channels, find the exact second something is said, and write a digest of a channel's recent videos. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript)."
+    },
+    {
+      "name": "plainprobe-web",
+      "source": "./plugins/web",
+      "description": "Web pages for AI agents: turn links, PDF and Office files into clean Markdown, or save a whole documentation site as a folder of Markdown files. Uses the Plainprobe Actors on Apify (Apify account needed, pay per page)."
     }
   ]
 }
