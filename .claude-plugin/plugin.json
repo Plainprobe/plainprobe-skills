@@ -1,0 +1,25 @@
+{
+  "name": "plainprobe-youtube",
+  "version": "1.0.0",
+  "description": "YouTube transcripts for AI agents: read videos, playlists or channels, and find the exact second something is said. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript).",
+  "author": {
+    "name": "Plainprobe",
+    "url": "https://github.com/Plainprobe"
+  },
+  "homepage": "https://plainprobe.github.io",
+  "repository": "https://github.com/Plainprobe/plainprobe-skills",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "transcript",
+    "captions",
+    "citations",
+    "mcp"
+  ],
+  "mcpServers": {
+    "youtube-transcript": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=plainprobe/youtube-transcript-ai"
+    }
+  }
+}

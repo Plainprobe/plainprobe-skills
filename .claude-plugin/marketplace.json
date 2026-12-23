@@ -1,0 +1,14 @@
+{
+  "name": "plainprobe",
+  "owner": {
+    "name": "Plainprobe"
+  },
+  "description": "Plainprobe plugins for AI agents",
+  "plugins": [
+    {
+      "name": "plainprobe-youtube",
+      "source": "./",
+      "description": "YouTube transcripts for AI agents: read videos, playlists or channels, and find the exact second something is said. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript)."
+    }
+  ]
+}
