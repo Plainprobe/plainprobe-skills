@@ -2,8 +2,8 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "displayName": "YouTube Transcripts (Plainprobe)",
   "name": "plainprobe-youtube",
-  "version": "1.0.0",
-  "description": "YouTube transcripts for AI agents: read videos, playlists or channels, and find the exact second something is said. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript).",
+  "version": "1.1.0",
+  "description": "YouTube transcripts for AI agents: read videos, playlists or channels, find the exact second something is said, and write a digest of a channel's recent videos. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript).",
   "author": {
     "name": "Plainprobe",
     "url": "https://github.com/Plainprobe"
