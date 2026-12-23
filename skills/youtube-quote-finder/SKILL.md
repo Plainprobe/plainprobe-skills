@@ -32,6 +32,10 @@ Out of scope:
 - Apify account ([sign up](https://apify.com)), Apify CLI (`npm install -g apify-cli`) and `jq`
 - `apify login`, or the `APIFY_TOKEN` environment variable
 
+The `plainprobe--youtube-transcript-ai` MCP tool, when connected (it comes with this repository's plugin), does the
+same without `APIFY_TOKEN`: pass it the same input, then read the rows with `get-dataset-items`. Set `fields` to
+`"status,title,url,matchCount,matches"` to avoid loading everything.
+
 ## Actor routing
 
 | User need | Actor ID | Tier | Best for |
