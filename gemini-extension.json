@@ -1,0 +1,11 @@
+{
+  "name": "plainprobe-youtube",
+  "version": "1.0.0",
+  "description": "YouTube transcripts for Gemini CLI: read videos, playlists or channels, and find the exact second something is said. Uses the Plainprobe Actor on Apify (Apify account needed, pay per transcript).",
+  "mcpServers": {
+    "youtube-transcript": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=plainprobe/youtube-transcript-ai"
+    }
+  }
+}
