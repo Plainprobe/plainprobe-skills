@@ -14,15 +14,28 @@ Calls the Apify Actor [`plainprobe/youtube-transcript-ai`](https://apify.com/pla
 
 ## Run it
 
-One synchronous call returns the dataset items:
+One synchronous call returns the dataset items. Save them to a file: a full record repeats the text in `segments` and `chunks`, about 100,000 characters for a 25-minute video.
 
 ```bash
 curl -s -X POST \
   "https://api.apify.com/v2/acts/plainprobe~youtube-transcript-ai/run-sync-get-dataset-items" \
   -H "Authorization: Bearer $APIFY_TOKEN" \
   -H "Content-Type: application/json" \
-  -d '{"videos": ["https://www.youtube.com/watch?v=jNQXAC9IVRw"]}'
+  -d '{"videos": ["https://www.youtube.com/watch?v=jNQXAC9IVRw"], "includeSegments": false}' > videos.json
 ```
+
+Then read only what you need (`jq`):
+
+```bash
+# One line per video: status, words, title. Look here first.
+jq -r '.[] | [.status, .wordCount, .title, .url] | @tsv' videos.json
+# Plain text
+jq -r '.[] | select(.status == "ok") | .text' videos.json
+# Or passages, each with a link that opens at that second, to quote or cite
+jq -r '.[] | select(.status == "ok") | .chunks[] | "\(.url)\n\(.text)\n"' videos.json
+```
+
+If `jq` fails, the file holds an API error instead of a list: read it with `head -c 500 videos.json`.
 
 Synchronous runs time out after 300 s. For large batches (more than about 200 videos), start a run with `POST /v2/acts/plainprobe~youtube-transcript-ai/runs`, poll `GET /v2/actor-runs/{runId}` until `status` is `SUCCEEDED`, then read `GET /v2/datasets/{defaultDatasetId}/items`.
 
